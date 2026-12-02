@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="850" viewBox="0 0 1280 850" role="img" aria-labelledby="title description">
   <title id="title">Crimson contribution village</title>
-  <desc id="description">Nabin0433's public GitHub calendar shows 2,858 contributions from 2025-11-30 to 2026-12-02. Taller towers show more activity. A radar chart shows activity by weekday, and a donut chart shows the distribution of days by activity level.</desc>
+  <desc id="description">Nabin0433's public GitHub calendar shows 2,859 contributions from 2025-11-30 to 2026-12-02. Taller towers show more activity. A radar chart shows activity by weekday, and a donut chart shows the distribution of days by activity level.</desc>
   <defs>
     <style>
       .label, .muted { font-family: Menlo, Consolas, monospace; }
@@ -1628,7 +1628,7 @@
 <g><title>2026-11-26 · 0 contributions</title>
 <polygon points="1114.0,764.5 1132.5,775.1 1116.0,784.9 1097.5,774.3" fill="#512632"/>
 </g>
-<g class="tower" style="animation-delay:576ms"><title>2026-12-02 · 3 contributions</title>
+<g class="tower" style="animation-delay:576ms"><title>2026-12-02 · 4 contributions</title>
 <polygon points="1170.5,766.1 1154.0,775.9 1154.0,785.9 1170.5,776.1" fill="#702828"/>
 <polygon points="1135.5,765.3 1154.0,775.9 1154.0,785.9 1135.5,775.3" fill="#4f2126"/>
 <polygon points="1152.0,755.5 1170.5,766.1 1154.0,775.9 1135.5,765.3" fill="#87342f"/>
@@ -1664,10 +1664,10 @@
 <text x="930.4" y="406.6" class="muted" dominant-baseline="middle" text-anchor="middle">Fri</text>
 <text x="843.5" y="297.7" class="muted" dominant-baseline="middle" text-anchor="middle">Sat</text>
 <text x="874.5" y="161.9" class="muted" dominant-baseline="middle" text-anchor="middle">Sun</text>
-<polygon points="1000.0,185.8 1047.6,224.1 1098.5,284.5 1059.0,384.5 979.3,305.0 984.9,265.5 961.1,231.0" fill="#e76766" fill-opacity=".35" stroke="#ff9b89" stroke-width="2"/>
+<polygon points="1000.0,185.8 1047.6,224.1 1098.7,284.5 1059.0,384.5 979.3,305.0 984.9,265.5 961.1,231.0" fill="#e76766" fill-opacity=".35" stroke="#ff9b89" stroke-width="2"/>
 <circle cx="1000.0" cy="185.8" r="3" fill="#ffb2a3"><title>447 contributions</title></circle>
 <circle cx="1047.6" cy="224.1" r="3" fill="#ffb2a3"><title>357 contributions</title></circle>
-<circle cx="1098.5" cy="284.5" r="3" fill="#ffb2a3"><title>593 contributions</title></circle>
+<circle cx="1098.7" cy="284.5" r="3" fill="#ffb2a3"><title>594 contributions</title></circle>
 <circle cx="1059.0" cy="384.5" r="3" fill="#ffb2a3"><title>798 contributions</title></circle>
 <circle cx="979.3" cy="305.0" r="3" fill="#ffb2a3"><title>280 contributions</title></circle>
 <circle cx="984.9" cy="265.5" r="3" fill="#ffb2a3"><title>91 contributions</title></circle>
@@ -1698,6 +1698,6 @@
 <text x="161" y="645" text-anchor="middle" class="total" font-size="35">368</text>
 <text x="161" y="670" text-anchor="middle" class="muted">DAYS</text>
 </g>
-  <text x="381" y="817" text-anchor="end" class="total" font-size="36">2,858</text>
+  <text x="381" y="817" text-anchor="end" class="total" font-size="36">2,859</text>
   <text x="395" y="817" class="label">GITHUB CONTRIBUTIONS</text>
 </svg>
