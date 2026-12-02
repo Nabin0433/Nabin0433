@@ -1,6 +1,6 @@
 <!-- Layout adapted from https://github.com/Meghamittal0920/Meghamittal0920 -->
 <p align="center">
-  <img src="./hero.svg" width="100%" alt="Nabin Karki, full stack and mobile engineer from Nepal. Animated Madara Uchiha intro with GitHub statistics." />
+  <img src="./assets/nabin-madara-hero.svg" width="100%" alt="Nabin Karki, full stack and mobile engineer from Nepal. Animated Madara Uchiha intro with GitHub statistics." />
 </p>
 
 <p align="center">
@@ -8,15 +8,15 @@
 </p>
 
 <p align="center">
-  <img src="./ninja-way.svg" width="100%" alt="My ninja way. I build responsive web apps, cross-platform mobile apps, and the backend and cloud infrastructure that power them." />
+  <img src="./assets/nabin-madara-ninja-way.svg" width="100%" alt="My ninja way. I build responsive web apps, cross-platform mobile apps, and the backend and cloud infrastructure that power them." />
 </p>
 
 <p align="center">
-  <img src="./jutsu-stack.svg" width="100%" alt="Jutsu arsenal. React, Next.js, TypeScript, Tailwind CSS, Redux, Node.js, NestJS, GraphQL, Prisma, Flutter, PostgreSQL, MongoDB, Redis, Docker, and Firebase." />
+  <img src="./assets/nabin-madara-jutsu-stack.svg" width="100%" alt="Jutsu arsenal. React, Next.js, TypeScript, Tailwind CSS, Redux, Node.js, NestJS, GraphQL, Prisma, Flutter, PostgreSQL, MongoDB, Redis, Docker, and Firebase." />
 </p>
 
 <p align="center">
-  <img src="./ninja-id.svg" width="100%" alt="Nabin Karki’s swinging Uchiha registration card and GitHub mission dashboard with repository, star, fork, and follower totals." />
+  <img src="./assets/nabin-madara-ninja-id.svg" width="100%" alt="Nabin Karki’s swinging Uchiha registration card and GitHub mission dashboard with repository, star, fork, and follower totals." />
 </p>
 
 <p align="center">
@@ -55,7 +55,7 @@
 <a href="https://github.com/Nabin0433#contribution-activity"><img src="./profile-3d-contrib/crimson-village.svg" width="100%" alt="Crimson isometric city of Nabin0433’s GitHub activity over the past year" /></a>
 
 <p align="center">
-  <img src="./connect.svg" width="100%" alt="Join the squad. Find Nabin on GitHub, his portfolio, LinkedIn, or the contact page." />
+  <img src="./assets/nabin-madara-connect.svg" width="100%" alt="Join the squad. Find Nabin on GitHub, his portfolio, LinkedIn, or the contact page." />
 </p>
 
 <a href="https://github.com/Nabin0433"><img src="https://img.shields.io/badge/GitHub-EF716A?style=for-the-badge&amp;logo=github&amp;logoColor=110E15" alt="GitHub" /></a>

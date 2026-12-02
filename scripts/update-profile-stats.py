@@ -75,8 +75,8 @@ def main():
         key=lambda repo: (-repo[1], repo[0].casefold()),
     )[:6]
     ranked.extend([("—", 0)] * (6 - len(ranked)))
-    for name in ("hero.svg", "ninja-id.svg"):
-        refresh_svg(ROOT / name, totals, ranked)
+    for name in ("nabin-madara-hero.svg", "nabin-madara-ninja-id.svg"):
+        refresh_svg(ROOT / "assets" / name, totals, ranked)
 
 
 if __name__ == "__main__":
