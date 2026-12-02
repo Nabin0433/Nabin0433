@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="552" viewBox="0 0 1280 552" role="img" aria-labelledby="title description">
+  <title id="title">S-Rank Missions</title>
+  <desc id="description">Six GitHub projects by Nabin Karki, with descriptions, technology stacks, and star counts.</desc>
+  <defs>
+    <linearGradient id="surface" x2="0" y2="1">
+      <stop stop-color="#20141e"/>
+      <stop offset="1" stop-color="#110e15"/>
+    </linearGradient>
+    <linearGradient id="border" x2="1" y2="1">
+      <stop stop-color="#ff7168" stop-opacity=".55"/>
+      <stop offset=".5" stop-color="#453040"/>
+      <stop offset="1" stop-color="#b689ed" stop-opacity=".5"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1">
+      <stop stop-color="#e45167" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#e45167" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r=".8" fill="#fff" fill-opacity=".05"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1280" height="552" rx="24"/></clipPath>
+    <rect id="row" x="36" y="-25" width="1208" height="50" rx="12"/>
+    <path id="star" d="m0-10 2.9 6.1 6.8 1-4.9 4.8 1.2 6.8L0 5.5l-6 3.2 1.2-6.8-4.9-4.8 6.8-1z"/>
+  </defs>
+
+  <style>
+    text { font-family: system-ui, sans-serif; dominant-baseline: central; }
+    .heading { fill: #fdf2ec; font-size: 34px; font-weight: 720; }
+    .label, .chip text, .stars { font-family: ui-monospace, Menlo, Consolas, monospace; }
+    .label { fill: #d5aeb9; font-size: 13px; font-weight: 700; letter-spacing: 1.8px; }
+    .row-background { fill: #fff; fill-opacity: .025; stroke: #453040; }
+    .mission { fill: #ffa59a; font-size: 21px; font-weight: 700; }
+    .summary { fill: #e7d5df; font-size: 19px; }
+    .chip rect { fill: #b689ed; fill-opacity: .08; stroke: #b689ed; stroke-opacity: .28; }
+    .chip text { fill: #e8d5f8; font-size: 14px; text-anchor: middle; }
+    .stars { fill: #ffd08a; font-size: 18px; font-weight: 700; }
+    @media (prefers-reduced-motion: no-preference) {
+      .mission-row { animation: enter .42s ease-out both; animation-delay: var(--delay, 0ms); }
+    }
+    @keyframes enter {
+      from { opacity: .66; translate: 0 5px; }
+      to { opacity: 1; translate: 0 0; }
+    }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="552" fill="url(#surface)"/>
+    <rect width="700" height="300" fill="url(#glow)"/>
+    <rect width="1280" height="552" fill="url(#dots)"/>
+  </g>
+  <rect x=".75" y=".75" width="1278.5" height="550.5" rx="23.25" fill="none" stroke="url(#border)" stroke-width="1.5"/>
+
+  <g transform="translate(61 62)">
+    <circle r="23" fill="#ff7168" fill-opacity=".1" stroke="#ff7168" stroke-opacity=".4"/>
+    <path d="M-10-3a10 10 0 0 1 20 0c0 4.1-4 6.6-8.5 7.1V10h-3V4.1C-6 3.6-10 1.1-10-3Z" fill="#ff7168"/>
+    <path d="M-9.9-2H9.9C9.4 1.6 5.7 3.6 1.5 4.1V10h-3V4.1C-5.7 3.6-9.4 1.6-9.9-2Z" fill="#fdf2ec"/>
+  </g>
+  <text x="100" y="62" class="heading">S-Rank Missions</text>
+  <path d="M36 104H1244" stroke="#573641"/>
+
+  <g class="label">
+    <text x="60" y="132">MISSION</text>
+    <text x="322" y="132">WHAT IT IS</text>
+    <text x="832" y="132">JUTSU USED</text>
+    <text x="1201" y="132" text-anchor="middle">STARS</text>
+  </g>
+
+  <g class="mission-row" transform="translate(0 178)">
+    <use href="#row" class="row-background"/>
+    <text x="60" class="mission">Reddit 2.0</text>
+    <text x="322" class="summary">A Reddit-style community app.</text>
+    <g class="chip" transform="translate(832 0)">
+      <rect y="-14" width="79" height="28" rx="8"/><text x="39.5">Next.js</text>
+      <rect x="89" y="-14" width="110" height="28" rx="8"/><text x="144">TypeScript</text>
+    </g>
+    <use href="#star" x="1187" fill="#ffd08a"/><text x="1206" class="stars">4</text>
+  </g>
+
+  <g class="mission-row" transform="translate(0 242)" style="--delay: 45ms">
+    <use href="#row" class="row-background"/>
+    <text x="60" class="mission">30 Days of Next.js</text>
+    <text x="322" class="summary">A 30-day Next.js coding challenge.</text>
+    <g class="chip" transform="translate(832 0)">
+      <rect y="-14" width="79" height="28" rx="8"/><text x="39.5">Next.js</text>
+      <rect x="89" y="-14" width="110" height="28" rx="8"/><text x="144">JavaScript</text>
+    </g>
+    <use href="#star" x="1187" fill="#ffd08a"/><text x="1206" class="stars">3</text>
+  </g>
+
+  <g class="mission-row" transform="translate(0 306)" style="--delay: 90ms">
+    <use href="#row" class="row-background"/>
+    <text x="60" class="mission">Airbnb Clone</text>
+    <text x="322" class="summary">An Airbnb-inspired web app.</text>
+    <g class="chip" transform="translate(832 0)">
+      <rect y="-14" width="79" height="28" rx="8"/><text x="39.5">Next.js</text>
+      <rect x="89" y="-14" width="110" height="28" rx="8"/><text x="144">JavaScript</text>
+    </g>
+    <use href="#star" x="1187" fill="#ffd08a"/><text x="1206" class="stars">2</text>
+  </g>
+
+  <g class="mission-row" transform="translate(0 370)" style="--delay: 135ms">
+    <use href="#row" class="row-background"/>
+    <text x="60" class="mission">Netflix Clone</text>
+    <text x="322" class="summary">A streaming app clone with eSewa payment integration.</text>
+    <g class="chip" transform="translate(832 0)">
+      <rect y="-14" width="110" height="28" rx="8"/><text x="55">JavaScript</text>
+      <rect x="120" y="-14" width="63" height="28" rx="8"/><text x="151.5">eSewa</text>
+    </g>
+    <use href="#star" x="1187" fill="#ffd08a"/><text x="1206" class="stars">2</text>
+  </g>
+
+  <g class="mission-row" transform="translate(0 434)" style="--delay: 180ms">
+    <use href="#row" class="row-background"/>
+    <text x="60" class="mission">Flutter To-Do</text>
+    <text x="322" class="summary">A Flutter task app with a Node.js server.</text>
+    <g class="chip" transform="translate(832 0)">
+      <rect y="-14" width="80" height="28" rx="8"/><text x="40">Flutter</text>
+      <rect x="90" y="-14" width="56" height="28" rx="8"/><text x="118">BLoC</text>
+      <rect x="156" y="-14" width="80" height="28" rx="8"/><text x="196">Node.js</text>
+    </g>
+    <use href="#star" x="1187" fill="#ffd08a"/><text x="1206" class="stars">2</text>
+  </g>
+
+  <g class="mission-row" transform="translate(0 498)" style="--delay: 225ms">
+    <use href="#row" class="row-background"/>
+    <text x="60" class="mission">Instagram Clone</text>
+    <text x="322" class="summary">A Flutter app with authentication, posts, and stories.</text>
+    <g class="chip" transform="translate(832 0)">
+      <rect y="-14" width="80" height="28" rx="8"/><text x="40">Flutter</text>
+      <rect x="90" y="-14" width="56" height="28" rx="8"/><text x="118">Dart</text>
+    </g>
+    <use href="#star" x="1187" fill="#ffd08a"/><text x="1206" class="stars">1</text>
+  </g>
+</svg>

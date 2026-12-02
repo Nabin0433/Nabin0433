@@ -1,75 +1,74 @@
-<div align="center">
+<!-- Layout adapted from https://github.com/Meghamittal0920/Meghamittal0920 -->
+<p align="center">
+  <img src="./hero.svg" width="100%" alt="Nabin Karki, full stack and mobile engineer from Nepal. Animated Madara Uchiha intro with GitHub statistics." />
+</p>
 
-<!-- 🎬 HERO  video intro -->
-<img src="./hero.svg?v=1" alt="Hi, I'm Megha Mittal  Frontend Developer" width="100%"/>
+<p align="center">
+  <img src="./assets/madara-awakening.gif" width="100%" alt="Six Paths Madara slowly gathers violet chakra beneath a crimson eclipse and summons a towering Perfect Susanoo." />
+</p>
 
-<br/><br/>
+<p align="center">
+  <img src="./ninja-way.svg" width="100%" alt="My ninja way. I build responsive web apps, cross-platform mobile apps, and the backend and cloud infrastructure that power them." />
+</p>
 
-<img src="./team7-dance.gif" alt="Team 7 chibi dance" width="260"/>
+<p align="center">
+  <img src="./jutsu-stack.svg" width="100%" alt="Jutsu arsenal. React, Next.js, TypeScript, Tailwind CSS, Redux, Node.js, NestJS, GraphQL, Prisma, Flutter, PostgreSQL, MongoDB, Redis, Docker, and Firebase." />
+</p>
 
-<br/>
+<p align="center">
+  <img src="./ninja-id.svg" width="100%" alt="Nabin Karki’s swinging Uchiha registration card and GitHub mission dashboard with repository, star, fork, and follower totals." />
+</p>
 
-<!-- 🍥 MY NINJA WAY -->
-<img src="./ninja-way.svg?v=1" alt="My ninja way  what I build" width="100%"/>
+<p align="center">
+  <img src="./assets/s-rank-missions.svg" width="100%" alt="S-Rank Missions. Six projects with descriptions, technologies, and star counts. Expand Project links and details for the full list." />
+</p>
 
-<br/><br/>
-
-<!-- 🔦 JUTSU ARSENAL -->
-<img src="./jutsu-stack.svg?v=1" alt="Jutsu arsenal  my tech stack" width="100%"/>
-
-<br/><br/>
-
-<!-- 🪪 NINJA REGISTRATION + MISSION DASHBOARD -->
-<img src="./ninja-id.svg?v=1" alt="Ninja registration card and live GitHub dashboard" width="100%"/>
-
-<br/><br/>
-
-</div>
-
-## 🍥 S-Rank Missions
+<details>
+<summary>Project links and details</summary>
 
 <table>
 <tr><th>Mission</th><th>What it is</th><th>Jutsu used</th><th align="center">⭐</th></tr>
-<tr><td><a href="https://github.com/Meghamittal0920/itachi"><b>Itachi</b></a></td><td>Cinematic Uchiha experience  crows, sharingan, scroll-driven story</td><td><code>JavaScript</code> <code>CSS</code></td><td align="center"><b>175</b></td></tr>
-<tr><td><a href="https://github.com/Meghamittal0920/Naruto-SageMode"><b>Naruto  Sage Mode</b></a></td><td>Awwwards-style scroll experience with a thunder-crack transformation</td><td><code>HTML</code> <code>GSAP</code></td><td align="center"><b>72</b></td></tr>
-<tr><td><a href="https://github.com/Meghamittal0920/Zoro-King-of-hell"><b>Zoro  King of Hell</b></a></td><td>Cinematic character landing page</td><td><code>HTML</code> <code>CSS</code> <code>JS</code></td><td align="center"><b>23</b></td></tr>
-<tr><td><a href="https://github.com/Meghamittal0920/Minato"><b>Minato</b></a></td><td>Flying Raijin speed  motion-heavy tribute build</td><td><code>JavaScript</code></td><td align="center"><b>22</b></td></tr>
-<tr><td><a href="https://github.com/Meghamittal0920/Gojo"><b>Gojo</b></a></td><td>Infinity / Six Eyes themed interactive page</td><td><code>HTML</code> <code>CSS</code></td><td align="center"><b>21</b></td></tr>
-<tr><td><a href="https://github.com/Meghamittal0920/One-Piece-3D-Website"><b>One Piece 3D</b></a></td><td>3D web experience on the Grand Line</td><td><code>TypeScript</code> <code>Three.js</code></td><td align="center">⚓</td></tr>
+<tr><td><a href="https://github.com/Nabin0433/next-reddit"><b>Reddit 2.0</b></a></td><td>A Reddit-style community app.</td><td><code>Next.js</code> <code>TypeScript</code></td><td align="center"><a href="https://github.com/Nabin0433/next-reddit/stargazers"><b>4</b></a></td></tr>
+<tr><td><a href="https://github.com/Nabin0433/next-js-challange"><b>30 Days of Next.js</b></a></td><td>A 30-day Next.js coding challenge.</td><td><code>Next.js</code> <code>JavaScript</code></td><td align="center"><a href="https://github.com/Nabin0433/next-js-challange/stargazers"><b>3</b></a></td></tr>
+<tr><td><a href="https://github.com/Nabin0433/next-aribnd"><b>Airbnb Clone</b></a></td><td>An Airbnb-inspired web app.</td><td><code>Next.js</code> <code>JavaScript</code></td><td align="center"><a href="https://github.com/Nabin0433/next-aribnd/stargazers"><b>2</b></a></td></tr>
+<tr><td><a href="https://github.com/Nabin0433/Netflix-clone"><b>Netflix Clone</b></a></td><td>A streaming app clone with eSewa payment integration.</td><td><code>JavaScript</code> <code>eSewa</code></td><td align="center"><a href="https://github.com/Nabin0433/Netflix-clone/stargazers"><b>2</b></a></td></tr>
+<tr><td><a href="https://github.com/Nabin0433/Futter_Todo_App"><b>Flutter To-Do</b></a></td><td>A Flutter task app with a Node.js server.</td><td><code>Flutter</code> <code>BLoC</code> <code>Node.js</code></td><td align="center"><a href="https://github.com/Nabin0433/Futter_Todo_App/stargazers"><b>2</b></a></td></tr>
+<tr><td><a href="https://github.com/Nabin0433/instagram-clone"><b>Instagram Clone</b></a></td><td>A Flutter app with authentication, posts, and stories.</td><td><code>Flutter</code> <code>Dart</code></td><td align="center"><a href="https://github.com/Nabin0433/instagram-clone/stargazers"><b>1</b></a></td></tr>
 </table>
+
+</details>
 
 <div align="center">
 
-<a href="https://github.com/Meghamittal0920?tab=repositories"><b>→ See all 32 repositories</b></a>
+<a href="https://github.com/Nabin0433?tab=repositories"><b>→ See all repositories</b></a>
+&nbsp;·&nbsp;
+<a href="https://nabin-karki.com.np/projects"><b>Explore my portfolio ↗</b></a>
 
-<br/><br/>
-
-<img src="./rasengan-run.gif" alt="Naruto running with a rasengan" width="150"/>
+<p align="center">
+  <img src="./assets/madara-run.gif" width="150" alt="Chibi Madara sprinting with violet chakra in his hand" />
+</p>
 
 ### 🌃 My contribution village
 
-*Every commit raises another building  rebuilt automatically every day.*
+*Taller towers mark more active days. The calendar refreshes daily.*
 
-<img src="./profile-3d-contrib/profile-night-view.svg" alt="3D contribution city" width="100%"/>
+<a href="https://github.com/Nabin0433#contribution-activity"><img src="./profile-3d-contrib/crimson-village.svg" width="100%" alt="Crimson isometric city of Nabin0433’s GitHub activity over the past year" /></a>
 
-<br/><br/>
+<p align="center">
+  <img src="./connect.svg" width="100%" alt="Join the squad. Find Nabin on GitHub, his portfolio, LinkedIn, or the contact page." />
+</p>
 
-<!-- 💌 JOIN THE SQUAD -->
-<img src="./connect.svg?v=1" alt="Let's connect" width="100%"/>
+<a href="https://github.com/Nabin0433"><img src="https://img.shields.io/badge/GitHub-EF716A?style=for-the-badge&amp;logo=github&amp;logoColor=110E15" alt="GitHub" /></a>
+<a href="https://nabin-karki.com.np/"><img src="https://img.shields.io/badge/Portfolio-F7A084?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=110E15" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/nabin-karki-18a514204/"><img src="https://img.shields.io/badge/LinkedIn-B689ED?style=for-the-badge&amp;logoColor=110E15" alt="LinkedIn" /></a>
+<a href="https://nabin-karki.com.np/contact"><img src="https://img.shields.io/badge/Contact-7BE0A6?style=for-the-badge&amp;logo=maildotru&amp;logoColor=110E15" alt="Contact" /></a>
 
-<a href="https://github.com/Meghamittal0920"><img src="https://img.shields.io/badge/GitHub-ff7a1a?style=for-the-badge&logo=github&logoColor=0b0d13" alt="GitHub"/></a>
-<a href="mailto:meghamittal563@gmail.com"><img src="https://img.shields.io/badge/Email-e2383f?style=for-the-badge&logo=gmail&logoColor=0b0d13" alt="Email"/></a>
-<a href="https://www.instagram.com/meghamittal92000"><img src="https://img.shields.io/badge/Instagram-c77dff?style=for-the-badge&logo=instagram&logoColor=0b0d13" alt="Instagram"/></a>
-<a href="https://www.threads.net/@meghamittal92000"><img src="https://img.shields.io/badge/Threads-2fd48a?style=for-the-badge&logo=threads&logoColor=0b0d13" alt="Threads"/></a>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Nabin0433&amp;color=ae384a&amp;style=for-the-badge&amp;label=VISITORS" alt="Profile views" />
+</p>
 
-<br/><br/>
+<img src="./assets/madara-walk.gif" width="90" alt="Chibi Madara walking" />
 
-<img src="https://komarev.com/ghpvc/?username=Meghamittal0920&color=ff7a1a&style=for-the-badge&label=VISITORS" alt="Profile views"/>
-
-<br/>
-
-<img src="./chibi-walk.gif" alt="Chibi Naruto walking" width="90"/>
-
-**Dattebayo  keep coding, keep growing.** 🍥
+**Thoughtful code. Useful products.** 🔴
 
 </div>
