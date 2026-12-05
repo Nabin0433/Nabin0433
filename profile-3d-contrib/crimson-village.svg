@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="850" viewBox="0 0 1280 850" role="img" aria-labelledby="title description">
   <title id="title">Crimson contribution village</title>
-  <desc id="description">Nabin0433's public GitHub calendar shows 2,864 contributions from 2025-11-30 to 2026-12-03. Taller towers show more activity. A radar chart shows activity by weekday, and a donut chart shows the distribution of days by activity level.</desc>
+  <desc id="description">Nabin0433's public GitHub calendar shows 2,870 contributions from 2025-11-30 to 2026-12-05. Taller towers show more activity. A radar chart shows activity by weekday, and a donut chart shows the distribution of days by activity level.</desc>
   <defs>
     <style>
       .label, .muted { font-family: Menlo, Consolas, monospace; }
@@ -19,7 +19,7 @@
   </defs>
   <rect x=".75" y=".75" width="1278.5" height="848.5" rx="23.25" fill="url(#background)" stroke="#733a43" stroke-width="1.5"/>
   <text x="42" y="45" class="label">// CRIMSON CONTRIBUTION VILLAGE</text>
-  <text x="1238" y="45" text-anchor="end" class="muted">2025-11-30 to 2026-12-03</text>
+  <text x="1238" y="45" text-anchor="end" class="muted">2025-11-30 to 2026-12-05</text>
 <g><title>2025-11-30 · 0 contributions</title>
 <polygon points="166.0,136.0 184.5,146.6 168.0,156.4 149.5,145.8" fill="#512632"/>
 </g>
@@ -1647,6 +1647,14 @@
 <g><title>2026-11-28 · 0 contributions</title>
 <polygon points="1078.0,785.5 1096.5,796.1 1080.0,805.9 1061.5,795.3" fill="#512632"/>
 </g>
+<g class="tower" style="animation-delay:558ms"><title>2026-12-04 · 6 contributions</title>
+<polygon points="1134.5,787.1 1118.0,796.9 1118.0,806.9 1134.5,797.1" fill="#702828"/>
+<polygon points="1099.5,786.3 1118.0,796.9 1118.0,806.9 1099.5,796.3" fill="#4f2126"/>
+<polygon points="1116.0,776.5 1134.5,787.1 1118.0,796.9 1099.5,786.3" fill="#87342f"/>
+</g>
+<g><title>2026-12-05 · 0 contributions</title>
+<polygon points="1098.0,797.0 1116.5,807.6 1100.0,817.4 1081.5,806.8" fill="#512632"/>
+</g>
 <g class="radar">
 <text x="1000" y="76" text-anchor="middle" class="label">CONTRIBUTIONS BY WEEKDAY</text>
 <polygon points="1000.0,228.0 1026.6,240.8 1033.1,269.6 1014.8,292.6 985.2,292.6 966.9,269.6 973.4,240.8" fill="none" stroke="#72505a" stroke-dasharray="3 5"/>
@@ -1667,40 +1675,40 @@
 <text x="930.4" y="406.6" class="muted" dominant-baseline="middle" text-anchor="middle">Fri</text>
 <text x="843.5" y="297.7" class="muted" dominant-baseline="middle" text-anchor="middle">Sat</text>
 <text x="874.5" y="161.9" class="muted" dominant-baseline="middle" text-anchor="middle">Sun</text>
-<polygon points="1000.0,186.0 1047.4,224.2 1098.9,284.6 1059.0,384.5 979.3,304.9 984.9,265.4 961.2,231.0" fill="#e76766" fill-opacity=".35" stroke="#ff9b89" stroke-width="2"/>
+<polygon points="1000.0,186.0 1047.4,224.2 1098.9,284.6 1059.0,384.5 978.9,305.8 984.9,265.4 961.2,231.0" fill="#e76766" fill-opacity=".35" stroke="#ff9b89" stroke-width="2"/>
 <circle cx="1000.0" cy="186.0" r="3" fill="#ffb2a3"><title>447 contributions</title></circle>
 <circle cx="1047.4" cy="224.2" r="3" fill="#ffb2a3"><title>357 contributions</title></circle>
 <circle cx="1098.9" cy="284.6" r="3" fill="#ffb2a3"><title>597 contributions</title></circle>
 <circle cx="1059.0" cy="384.5" r="3" fill="#ffb2a3"><title>800 contributions</title></circle>
-<circle cx="979.3" cy="304.9" r="3" fill="#ffb2a3"><title>280 contributions</title></circle>
+<circle cx="978.9" cy="305.8" r="3" fill="#ffb2a3"><title>286 contributions</title></circle>
 <circle cx="984.9" cy="265.4" r="3" fill="#ffb2a3"><title>91 contributions</title></circle>
 <circle cx="961.2" cy="231.0" r="3" fill="#ffb2a3"><title>292 contributions</title></circle>
 </g>
 <g class="activity-levels">
 <text x="66" y="508" class="label">DAYS BY ACTIVITY LEVEL</text>
-<circle cx="161" cy="648" r="79" pathLength="100" fill="none" stroke-width="35" stroke="#512632" stroke-dasharray="29.53930 100" stroke-dashoffset="0.00000" transform="rotate(-90 161 648)"/>
+<circle cx="161" cy="648" r="79" pathLength="100" fill="none" stroke-width="35" stroke="#512632" stroke-dasharray="29.64960 100" stroke-dashoffset="0.00000" transform="rotate(-90 161 648)"/>
 <rect x="279" y="578" width="14" height="14" rx="2" fill="#512632"/>
 <text x="302" y="590" class="muted">None</text>
-<text x="431" y="590" text-anchor="end" class="muted">109</text>
-<circle cx="161" cy="648" r="79" pathLength="100" fill="none" stroke-width="35" stroke="#87342f" stroke-dasharray="55.01355 100" stroke-dashoffset="-29.53930" transform="rotate(-90 161 648)"/>
+<text x="431" y="590" text-anchor="end" class="muted">110</text>
+<circle cx="161" cy="648" r="79" pathLength="100" fill="none" stroke-width="35" stroke="#87342f" stroke-dasharray="54.98652 100" stroke-dashoffset="-29.64960" transform="rotate(-90 161 648)"/>
 <rect x="279" y="606" width="14" height="14" rx="2" fill="#87342f"/>
 <text x="302" y="618" class="muted">Low</text>
-<text x="431" y="618" text-anchor="end" class="muted">203</text>
-<circle cx="161" cy="648" r="79" pathLength="100" fill="none" stroke-width="35" stroke="#bc493f" stroke-dasharray="10.02710 100" stroke-dashoffset="-84.55285" transform="rotate(-90 161 648)"/>
+<text x="431" y="618" text-anchor="end" class="muted">204</text>
+<circle cx="161" cy="648" r="79" pathLength="100" fill="none" stroke-width="35" stroke="#bc493f" stroke-dasharray="9.97305 100" stroke-dashoffset="-84.63612" transform="rotate(-90 161 648)"/>
 <rect x="279" y="634" width="14" height="14" rx="2" fill="#bc493f"/>
 <text x="302" y="646" class="muted">Medium</text>
 <text x="431" y="646" text-anchor="end" class="muted">37</text>
-<circle cx="161" cy="648" r="79" pathLength="100" fill="none" stroke-width="35" stroke="#e56356" stroke-dasharray="3.79404 100" stroke-dashoffset="-94.57995" transform="rotate(-90 161 648)"/>
+<circle cx="161" cy="648" r="79" pathLength="100" fill="none" stroke-width="35" stroke="#e56356" stroke-dasharray="3.77358 100" stroke-dashoffset="-94.60916" transform="rotate(-90 161 648)"/>
 <rect x="279" y="662" width="14" height="14" rx="2" fill="#e56356"/>
 <text x="302" y="674" class="muted">High</text>
 <text x="431" y="674" text-anchor="end" class="muted">14</text>
-<circle cx="161" cy="648" r="79" pathLength="100" fill="none" stroke-width="35" stroke="#ff8d7a" stroke-dasharray="1.62602 100" stroke-dashoffset="-98.37398" transform="rotate(-90 161 648)"/>
+<circle cx="161" cy="648" r="79" pathLength="100" fill="none" stroke-width="35" stroke="#ff8d7a" stroke-dasharray="1.61725 100" stroke-dashoffset="-98.38275" transform="rotate(-90 161 648)"/>
 <rect x="279" y="690" width="14" height="14" rx="2" fill="#ff8d7a"/>
 <text x="302" y="702" class="muted">Very high</text>
 <text x="431" y="702" text-anchor="end" class="muted">6</text>
-<text x="161" y="645" text-anchor="middle" class="total" font-size="35">369</text>
+<text x="161" y="645" text-anchor="middle" class="total" font-size="35">371</text>
 <text x="161" y="670" text-anchor="middle" class="muted">DAYS</text>
 </g>
-  <text x="381" y="817" text-anchor="end" class="total" font-size="36">2,864</text>
+  <text x="381" y="817" text-anchor="end" class="total" font-size="36">2,870</text>
   <text x="395" y="817" class="label">GITHUB CONTRIBUTIONS</text>
 </svg>
