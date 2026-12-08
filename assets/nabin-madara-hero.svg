@@ -225,7 +225,7 @@ text{font-family:'JBM',ui-monospace,Menlo,Consolas,monospace}
     <text class="sgm fu" x="52" y="378" font-size="16" fill="#bdadba" style="animation-delay:2.7s">and the systems behind them.</text>
     <g class="fu" style="animation-delay:3.0s">
       <rect x="56" y="398" width="118" height="54" rx="12" fill="#fff" fill-opacity=".03" stroke="#453040" />
-      <text class="sg" x="70" y="428" font-size="22" fill="#ff7168" data-stat="repos">42</text>
+      <text class="sg" x="70" y="428" font-size="22" fill="#ff7168" data-stat="repos">41</text>
       <text class="jb" x="70" y="444" font-size="9" fill="#bdadba" letter-spacing="1.6">REPOS</text>
     </g>
     <g class="fu" style="animation-delay:3.12s">
@@ -235,7 +235,7 @@ text{font-family:'JBM',ui-monospace,Menlo,Consolas,monospace}
     </g>
     <g class="fu" style="animation-delay:3.24s">
       <rect x="320" y="398" width="118" height="54" rx="12" fill="#fff" fill-opacity=".03" stroke="#453040" />
-      <text class="sg" x="334" y="428" font-size="22" fill="#ff7168" data-stat="followers">14</text>
+      <text class="sg" x="334" y="428" font-size="22" fill="#ff7168" data-stat="followers">15</text>
       <text class="jb" x="334" y="444" font-size="9" fill="#bdadba" letter-spacing="1.6">FOLLOWERS</text>
     </g>
     <g class="fu" style="animation-delay:3.5s">

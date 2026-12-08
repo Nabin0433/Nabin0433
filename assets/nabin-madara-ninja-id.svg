@@ -114,11 +114,11 @@ text{font-family:'JBM',ui-monospace,Menlo,Consolas,monospace}
     </text>
     <text class="sg counter-intermediate" x="438.0" y="196" font-size="33" fill="#fdf2ec" opacity="0" data-stat="repos" data-step="1">9<animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;0.5721;0.6791" dur="2.15s" begin="0s" fill="freeze" />
     </text>
-    <text class="sg counter-intermediate" x="438.0" y="196" font-size="33" fill="#fdf2ec" opacity="0" data-stat="repos" data-step="2">21<animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;0.6791;0.7860" dur="2.15s" begin="0s" fill="freeze" />
+    <text class="sg counter-intermediate" x="438.0" y="196" font-size="33" fill="#fdf2ec" opacity="0" data-stat="repos" data-step="2">20<animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;0.6791;0.7860" dur="2.15s" begin="0s" fill="freeze" />
     </text>
-    <text class="sg counter-intermediate" x="438.0" y="196" font-size="33" fill="#fdf2ec" opacity="0" data-stat="repos" data-step="3">34<animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;0.7860;0.8930" dur="2.15s" begin="0s" fill="freeze" />
+    <text class="sg counter-intermediate" x="438.0" y="196" font-size="33" fill="#fdf2ec" opacity="0" data-stat="repos" data-step="3">33<animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;0.7860;0.8930" dur="2.15s" begin="0s" fill="freeze" />
     </text>
-    <text class="sg" x="438.0" y="196" font-size="33" fill="#fdf2ec" opacity="1" data-stat="repos" data-step="4">42<animate attributeName="opacity" calcMode="discrete" values="0;1" keyTimes="0;0.8930" dur="2.15s" begin="0s" fill="freeze" />
+    <text class="sg" x="438.0" y="196" font-size="33" fill="#fdf2ec" opacity="1" data-stat="repos" data-step="4">41<animate attributeName="opacity" calcMode="discrete" values="0;1" keyTimes="0;0.8930" dur="2.15s" begin="0s" fill="freeze" />
     </text>
     <text class="jb" x="438.0" y="215" font-size="9.8" fill="#bdadba" letter-spacing="1.5">PUBLIC REPOS</text>
   </g>
@@ -176,11 +176,11 @@ text{font-family:'JBM',ui-monospace,Menlo,Consolas,monospace}
     </text>
     <text class="sg counter-intermediate" x="1063.5" y="196" font-size="33" fill="#fdf2ec" opacity="0" data-stat="followers" data-step="1">3<animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;0.6335;0.7251" dur="2.51s" begin="0s" fill="freeze" />
     </text>
-    <text class="sg counter-intermediate" x="1063.5" y="196" font-size="33" fill="#fdf2ec" opacity="0" data-stat="followers" data-step="2">7<animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;0.7251;0.8167" dur="2.51s" begin="0s" fill="freeze" />
+    <text class="sg counter-intermediate" x="1063.5" y="196" font-size="33" fill="#fdf2ec" opacity="0" data-stat="followers" data-step="2">8<animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;0.7251;0.8167" dur="2.51s" begin="0s" fill="freeze" />
     </text>
-    <text class="sg counter-intermediate" x="1063.5" y="196" font-size="33" fill="#fdf2ec" opacity="0" data-stat="followers" data-step="3">11<animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;0.8167;0.9084" dur="2.51s" begin="0s" fill="freeze" />
+    <text class="sg counter-intermediate" x="1063.5" y="196" font-size="33" fill="#fdf2ec" opacity="0" data-stat="followers" data-step="3">12<animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;0.8167;0.9084" dur="2.51s" begin="0s" fill="freeze" />
     </text>
-    <text class="sg" x="1063.5" y="196" font-size="33" fill="#fdf2ec" opacity="1" data-stat="followers" data-step="4">14<animate attributeName="opacity" calcMode="discrete" values="0;1" keyTimes="0;0.9084" dur="2.51s" begin="0s" fill="freeze" />
+    <text class="sg" x="1063.5" y="196" font-size="33" fill="#fdf2ec" opacity="1" data-stat="followers" data-step="4">15<animate attributeName="opacity" calcMode="discrete" values="0;1" keyTimes="0;0.9084" dur="2.51s" begin="0s" fill="freeze" />
     </text>
     <text class="jb" x="1063.5" y="215" font-size="9.8" fill="#bdadba" letter-spacing="1.5">FOLLOWERS</text>
   </g>
